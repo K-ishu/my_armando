@@ -22,7 +22,7 @@ Visualization Manager:
       Description Topic:
         Value: /robot_description
       Visual Enabled: true
-      Collision Enabled: true
+      Collision Enabled: false
       Alpha: 1
       Value: true
 
@@ -37,13 +37,13 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 0.10
+      Distance: 0.55
       Focal Point:
-        X: 0.00
-        Y: 0.00
+        X: 0.0
+        Y: 0.0
         Z: 0.08
       Pitch: 0.75
-      Yaw: 0.75
+      Yaw: 0.78
       Target Frame: base_link
       Value: Orbit (rviz)
     Saved: ~
